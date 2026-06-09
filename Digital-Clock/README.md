@@ -26,4 +26,4 @@ Digital Clock is a web application that displays the current time and date in re
 
 ## Author
 
-Your Name
+Srinivas
